@@ -29,8 +29,8 @@ jobs:
 
       - name: install bpftool
         run: |
-          BPFTOOL_VERSION=v7.7.0
-          BPFTOOL_SHA256=09150596f09356b0ff632dd7f9856e0ea86bf96b269e9bc94278d9a9432a268c
+          BPFTOOL_VERSION=v7.8.1
+          BPFTOOL_SHA256=112026bbdf48d0d00ccfc4926e59878d47943f97c197f959f110abe29c898ddc
           curl -sfL -o /tmp/bpftool.tar.gz \
             "https://github.com/libbpf/bpftool/releases/download/${BPFTOOL_VERSION}/bpftool-${BPFTOOL_VERSION}-amd64.tar.gz"
           echo "${BPFTOOL_SHA256}  /tmp/bpftool.tar.gz" | sha256sum -c -
